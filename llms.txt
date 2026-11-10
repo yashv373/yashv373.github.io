@@ -60,6 +60,7 @@ Google Scholar: https://scholar.google.com/citations?user=YZYt6oYAAAAJ&hl=en
 - Best Hack (₹10,000), M# Manipal Hackathon 2024, 408 teams (Oct 2024)
 
 ## Recent news
+- Nov 2026: Ranked Topper in two NPTEL certifications: "Introduction to Internet of Things" (Top 2%, IIT Kharagpur) and "VLSI Design Flow: RTL to GDS" (Top 5%, IIIT Delhi).
 - Oct 2026: Caught and fixed a bug in Netgen LVS Open source tool. The fix is a part of the 1.5.325 release. 
 - Sep 2026: Visited SEMICON India 2026 at Yashobhoomi, New Delhi, with my team from ST.
 - Sep 2026: Our ASCON-128a crypto accelerator got tapeout approval at the IEEE SSCS PICO Chipathon 2026. We couldn't make the final wafer run because of export rules on encryption hardware. 
@@ -69,6 +70,5 @@ Google Scholar: https://scholar.google.com/citations?user=YZYt6oYAAAAJ&hl=en
 - Mar 2026: Led Silizium 2026, ChipMIT's 3-day semiconductor summit with talks from Intel and AMD, an academic panel, and three hands-on workshops.
 - Jan 2026: Presented ChipMIT's work to Karthik Anand, AVP at Marvell Technology.
 - Jan 2026: Attended VLSID 2026 in Pune on a Local Fellowship.
-- Nov 2025: Our team won the Edge AI Accelerator track at Silicon Sprint 2025 (IEEE NITK, IEEE RVCE, Tenstorrent) by building a 4×4 systolic array in 24 hours.
 
 Note: other people share the name Yashvardhan Singh. This page is about the digital IC / chip design engineer from MIT Manipal and STMicroelectronics.

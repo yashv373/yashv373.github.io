@@ -13,6 +13,11 @@
   },
   "news": [
     {
+      "date": "Nov 2026",
+      "text": "Ranked Topper in two NPTEL certifications: \"Introduction to Internet of Things\" (Top 2%, IIT Kharagpur) and \"VLSI Design Flow: RTL to GDS\" (Top 5%, IIIT Delhi).",
+      "logo": "nptel"
+    },
+    {
       "date": "Oct 2026",
       "text": "Caught and fixed a bug in Netgen LVS Open source tool. The fix is a part of the 1.5.325 release. ",
       "logo": "github"
