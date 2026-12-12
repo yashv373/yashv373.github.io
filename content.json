@@ -172,6 +172,16 @@
   ],
   "projects": [
     {
+      "title": "Nishkam",
+      "dates": "Oct 2026 – Present",
+      "meta": "RTL2GDS in the browser, with questions, roadmaps, analog simulations, opportunities finder and more. A practice gym for VLSI aspirants.",
+      "text": "",
+      "bullets": "",
+      "links": "https://nishkam.world",
+      "logo": "nishkam",
+      "photos": ""
+    },
+    {
       "title": "ASCON-128a crypto accelerator",
       "dates": "May – Sep 2026",
       "meta": "IEEE SSCS PICO Chipathon 2026 · with RS Tarun (IIIT Bangalore) and Lakshmi Iyer (IIT Bombay)",
